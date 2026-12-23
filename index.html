@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TabelPeriodik_10126549_RidwanPramudya</title>
+<style>
+:root{--bg:#080d20;--panel:#111a35;--panel2:#172344;--text:#eef3ff;--muted:#b7c4e5;--cyan:#75e6ef;--purple:#b69cff;--line:#34436c;--gold:#ffd27a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6;background:radial-gradient(circle at 15% 10%,#25345e 0,transparent 28%),radial-gradient(circle at 90% 35%,#35245d 0,transparent 25%),#080d20}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20px 30px,#fff 99%,transparent),radial-gradient(1px 1px at 90px 80px,#fff 99%,transparent),radial-gradient(1px 1px at 160px 140px,#b8d8ff 99%,transparent);background-size:220px 190px}
+header,main,footer{position:relative;z-index:1}
+header{padding:56px 20px 34px;text-align:center;overflow:hidden}
+.author-credit{display:inline-block;margin:0 auto 18px;padding:6px 14px;border:1px solid #8e9be866;border-radius:999px;background:#182443aa;color:#d9d2ff;font-size:.82rem;font-weight:700;letter-spacing:1.2px;box-shadow:0 0 18px #8e9be822}
+.eyebrow{color:var(--cyan);letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2rem,6vw,3.7rem);line-height:1.1;margin:12px auto;max-width:850px}
+header p{max-width:680px;margin:16px auto;color:var(--muted)}
+.orbit{width:105px;height:105px;border-radius:50%;margin:26px auto 0;background:radial-gradient(circle at 30% 28%,#fff4c7,#b18be9 32%,#5262bd 68%,#1d285d);box-shadow:0 0 35px #a78bfa88;position:relative}
+.orbit:after{content:"";position:absolute;width:150px;height:35px;border:2px solid #a9dfff99;border-radius:50%;left:-24px;top:36px;transform:rotate(-22deg)}
+nav{position:sticky;top:0;z-index:5;background:#090f21eF;backdrop-filter:blur(10px);border-block:1px solid #34436c;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px}
+nav a{color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:20px;font-size:.88rem}
+nav a:hover{background:#26345b;color:white}
+main{max-width:1100px;margin:auto;padding:24px 18px 60px}
+section{margin:24px 0;padding:24px;background:#111a35eF;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 35px #0003}
+h2{margin-top:0;color:var(--cyan);font-size:1.55rem}
+h3{color:#d8ccff;margin-bottom:7px}
+p{margin-top:8px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.card{background:var(--panel2);border:1px solid #3c4b77;border-radius:13px;padding:15px}
+.card strong{color:var(--gold)}
+.callout{border-left:3px solid var(--purple);padding:10px 14px;background:#1b2546;border-radius:0 10px 10px 0;color:var(--muted)}
+button,.btn{border:0;border-radius:10px;background:linear-gradient(110deg,#6b70d6,#428fae);color:white;padding:10px 15px;font-weight:bold;cursor:pointer}
+button:hover{filter:brightness(1.13)}
+input,select{background:#0b1430;color:white;border:1px solid #53658e;border-radius:9px;padding:10px}
+.table-wrap{overflow-x:auto}
+.periodic{display:grid;grid-template-columns:repeat(18,minmax(39px,1fr));gap:4px;min-width:760px}
+.el{min-height:58px;border:1px solid #52648f;border-radius:7px;background:#1c3154;color:white;padding:4px 2px;text-align:center;cursor:pointer;font-size:.72rem}
+.el b{display:block;font-size:1rem;color:#fff}
+.el small{display:block;color:#cbd8f5;font-size:.58rem}
+.el:hover,.el:focus{outline:2px solid var(--gold);transform:translateY(-2px)}
+.nonmetal{background:#245b69}.noble{background:#4d4380}.alkali{background:#87543e}.alkaline{background:#75602e}.metalloid{background:#3c6b52}.halogen{background:#315d91}.transition{background:#34496e}.post{background:#625078}.lanth{background:#68508b}.act{background:#814d72}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.legend span{font-size:.75rem;padding:4px 8px;border-radius:20px;background:#26375d}
+#elementInfo{margin-top:14px;min-height:85px}
+details{background:#182443;border:1px solid #3b4b73;border-radius:10px;padding:12px;margin:9px 0}
+summary{cursor:pointer;font-weight:bold;color:#e2dcff}
+.question{padding:15px;margin:12px 0;border:1px solid #3b4b73;border-radius:12px;background:#172344}
+.question label{display:block;margin:7px 0;color:var(--muted);cursor:pointer}
+.result{padding:14px;border-radius:10px;background:#1c3154;margin-top:14px;display:none}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:.85rem}
+@media(max-width:600px){section{padding:17px}nav a{font-size:.78rem;padding:6px 8px}.periodic{min-width:700px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="author-credit">Ridz html (10126549)</div>
+  <div class="eyebrow">Mini eksplorasi sains • Sistem informasi unsur</div>
+  <h1>Jelajah Sistem<br><span style="color:#b9a5ff">Tabel Periodik</span></h1>
+  <p>118 unsur, satu peta besar untuk memahami bahan-bahan penyusun alam semesta. Yuk, kenali polanya tanpa harus menghafal semuanya sekaligus.</p>
+  <div class="orbit" aria-hidden="true"></div>
+</header>
+<nav>
+  <a href="#awal">Pendahuluan</a><a href="#teori">Teori</a><a href="#simulasi">Simulasi</a><a href="#contoh">Contoh soal</a><a href="#kuis">Kuis</a><a href="#kesimpulan">Kesimpulan</a>
+</nav>
+<main>
+<section id="awal">
+  <h2>01 — Pendahuluan: peta kecil dunia materi</h2>
+  <p>Coba lihat benda-benda di sekitar kita: udara yang dihirup, air minum, layar ponsel, sampai logam pada kendaraan. Semuanya tersusun dari materi, dan materi pada dasarnya dibangun dari unsur-unsur kimia.</p>
+  <p>Supaya unsur tidak menjadi daftar panjang yang membingungkan, para ilmuwan menyusunnya ke dalam <b>tabel periodik</b>. Unsur diatur berdasarkan kenaikan nomor atom dan kemiripan sifat. Karena disusun dengan pola, tabel ini membantu kita memperkirakan karakter suatu unsur, bukan sekadar menghafal nama dan simbolnya.</p>
+  <div class="callout">Bayangkan tabel periodik seperti peta galaksi: setiap unsur punya “alamat”, dan unsur yang berada di wilayah berdekatan sering memiliki sifat yang mirip.</div>
+  <h3>Tujuan pembelajaran</h3>
+  <ul>
+    <li>Menjelaskan alasan unsur disusun dalam tabel periodik.</li>
+    <li>Mengenali golongan, periode, blok, dan beberapa sifat periodik.</li>
+    <li>Membaca informasi dasar dari kotak unsur.</li>
+    <li>Menggunakan pola tabel untuk menjawab persoalan sederhana.</li>
+  </ul>
+  <h3>Sejarah singkat</h3>
+  <p>Pada abad ke-19, Dmitri Mendeleev menyusun unsur berdasarkan pola massa atom dan kemiripan sifat. Ia bahkan menyisakan tempat untuk unsur yang saat itu belum ditemukan. Tabel modern kemudian disempurnakan dengan dasar <b>nomor atom</b>, yaitu jumlah proton dalam inti atom.</p>
+</section>
+
+<section id="teori">
+  <h2>02 — Teori: cara membaca peta unsur</h2>
+  <div class="grid">
+    <div class="card"><strong>Nomor atom</strong><p>Menunjukkan jumlah proton. Nomor atom menjadi dasar urutan unsur pada tabel periodik.</p></div>
+    <div class="card"><strong>Golongan</strong><p>Kolom vertikal. Unsur dalam golongan yang sama umumnya memiliki jumlah elektron valensi yang mirip sehingga sifat kimianya cenderung serupa.</p></div>
+    <div class="card"><strong>Periode</strong><p>Baris horizontal. Nomor periode berkaitan dengan jumlah kulit elektron utama yang terisi pada atom unsur tersebut.</p></div>
+    <div class="card"><strong>Blok</strong><p>Pengelompokan s, p, d, dan f berdasarkan subkulit tempat elektron terakhir ditempatkan.</p></div>
+  </div>
+  <h3>Empat sifat periodik yang sering dibahas</h3>
+  <details open><summary>Jari-jari atom</summary><p>Ukuran relatif atom. Secara umum, jari-jari atom membesar dari atas ke bawah dalam satu golongan dan mengecil dari kiri ke kanan dalam satu periode.</p></details>
+  <details><summary>Energi ionisasi</summary><p>Energi minimum yang diperlukan untuk melepaskan satu elektron dari atom netral dalam fase gas. Secara umum, nilainya cenderung meningkat dari kiri ke kanan dan menurun dari atas ke bawah.</p></details>
+  <details><summary>Afinitas elektron</summary><p>Perubahan energi ketika atom netral dalam fase gas menerima elektron. Polanya memiliki beberapa pengecualian, jadi kecenderungannya tidak sesederhana satu garis lurus.</p></details>
+  <details><summary>Elektronegativitas</summary><p>Kemampuan atom menarik pasangan elektron dalam ikatan kimia. Secara umum, nilainya meningkat ke arah kanan atas tabel; fluor termasuk yang paling elektronegatif.</p></details>
+  <h3>Konfigurasi elektron</h3>
+  <p>Konfigurasi elektron menunjukkan bagaimana elektron tersusun pada kulit atau subkulit atom. Contohnya, natrium (Na) memiliki nomor atom 11, sehingga atom netralnya memiliki 11 elektron. Konfigurasi kulit sederhananya adalah <b>2, 8, 1</b>.</p>
+  <div class="callout">Catatan: arah tren di atas adalah kecenderungan umum. Ada pengecualian karena susunan elektron dan kestabilan subkulit.</div>
+</section>
+
+<section id="simulasi">
+  <h2>03 — Simulasi: klik unsur yang ingin kamu kenali</h2>
+  <p class="muted">Pilih salah satu kotak untuk melihat nomor atom, nama, dan kelompoknya. Gunakan kolom pencarian kalau ingin menemukan unsur tertentu.</p>
+  <input id="searchEl" type="search" placeholder="Cari nama atau simbol unsur..." aria-label="Cari unsur">
+  <div class="legend">
+    <span class="alkali">Logam alkali</span><span class="alkaline">Alkali tanah</span><span class="transition">Logam transisi</span><span class="post">Logam lainnya</span><span class="metalloid">Metaloid</span><span class="nonmetal">Nonlogam</span><span class="halogen">Halogen</span><span class="noble">Gas mulia</span><span class="lanth">Lantanida</span><span class="act">Aktinida</span>
+  </div>
+  <div class="table-wrap"><div class="periodic" id="periodic"></div></div>
+  <div class="card" id="elementInfo"><b>Belum ada unsur dipilih.</b><p class="muted">Klik salah satu kotak unsur di atas untuk membuka informasinya.</p></div>
+  <h3>Mini simulasi atom</h3>
+  <p>Atur jumlah proton untuk melihat nomor atom. Untuk atom netral, jumlah elektron sama dengan jumlah proton.</p>
+  <div class="grid">
+    <div class="card"><label for="protons">Jumlah proton</label><br><input id="protons" type="number" min="1" max="20" value="6"></div>
+    <div class="card"><label for="neutrons">Jumlah neutron</label><br><input id="neutrons" type="number" min="0" max="30" value="6"></div>
+    <div class="card"><label for="electrons">Jumlah elektron</label><br><input id="electrons" type="number" min="0" max="20" value="6"></div>
+  </div>
+  <div class="callout" id="atomResult" style="margin-top:12px">Atom dengan 6 proton adalah karbon. Jika elektronnya juga 6, atom bersifat netral.</div>
+</section>
+
+<section id="contoh">
+  <h2>04 — Contoh soal dan pembahasan</h2>
+  <p>Sepuluh latihan berikut disusun dari konsep paling dasar menuju penerapan pola tabel periodik.</p>
+  <details open><summary>1. Apa yang menentukan urutan unsur dalam tabel periodik modern?</summary><p><b>Jawaban: Nomor atom.</b><br>Langkah: nomor atom menyatakan jumlah proton. Tabel modern mengurutkan unsur dari nomor atom terkecil ke terbesar, bukan berdasarkan massa atom.</p></details>
+  <details><summary>2. Unsur dengan nomor atom 8 adalah unsur apa?</summary><p><b>Jawaban: Oksigen (O).</b><br>Langkah: cocokkan nomor atom 8 pada tabel. Unsur tersebut memiliki 8 proton; pada atom netral, elektronnya juga 8.</p></details>
+  <details><summary>3. Apa nama baris mendatar pada tabel periodik?</summary><p><b>Jawaban: Periode.</b><br>Langkah: baris mendatar disebut periode, sedangkan kolom tegak disebut golongan.</p></details>
+  <details><summary>4. Mengapa unsur dalam satu golongan sering memiliki sifat mirip?</summary><p><b>Jawaban: Karena susunan elektron valensinya mirip.</b><br>Langkah: elektron valensi berperan besar dalam pembentukan ikatan dan reaksi kimia, sehingga kemiripan elektron valensi membuat sifat kimia cenderung serupa.</p></details>
+  <details><summary>5. Berapa jumlah elektron atom netral magnesium (Mg), nomor atom 12?</summary><p><b>Jawaban: 12 elektron.</b><br>Langkah: atom netral memiliki jumlah proton dan elektron yang sama. Nomor atom Mg adalah 12, jadi elektronnya 12.</p></details>
+  <details><summary>6. Bagaimana kecenderungan jari-jari atom dari kiri ke kanan dalam satu periode?</summary><p><b>Jawaban: Cenderung mengecil.</b><br>Langkah: muatan inti efektif umumnya meningkat, sehingga elektron tertarik lebih kuat ke arah inti.</p></details>
+  <details><summary>7. Bagaimana kecenderungan jari-jari atom dari atas ke bawah dalam satu golongan?</summary><p><b>Jawaban: Cenderung membesar.</b><br>Langkah: setiap turun satu periode, atom umumnya memiliki tambahan kulit elektron sehingga ukurannya bertambah.</p></details>
+  <details><summary>8. Unsur golongan 18 dikenal sebagai apa?</summary><p><b>Jawaban: Gas mulia.</b><br>Langkah: golongan 18 berada di kolom paling kanan dan anggotanya memiliki kulit valensi yang relatif stabil.</p></details>
+  <details><summary>9. Apa konfigurasi elektron kulit sederhana natrium (Na) yang memiliki 11 elektron?</summary><p><b>Jawaban: 2, 8, 1.</b><br>Langkah: isi kulit pertama maksimal 2 elektron, kulit kedua 8 elektron, lalu sisa 1 elektron berada pada kulit ketiga.</p></details>
+  <details><summary>10. Apa yang dimaksud elektronegativitas?</summary><p><b>Jawaban: Kemampuan atom menarik pasangan elektron dalam ikatan kimia.</b><br>Langkah: ingat kata “menarik elektron”. Sifat ini membantu menjelaskan pembagian elektron dalam ikatan antaratom.</p></details>
+</section>
+
+<section id="kuis">
+  <h2>05 — Kuis: cek pemahamanmu</h2>
+  <p class="muted">Pilih satu jawaban untuk setiap pertanyaan, lalu tekan tombol periksa. Ada 8 pertanyaan singkat.</p>
+  <form id="quizForm">
+    <div class="question"><b>1. Dasar penyusunan tabel periodik modern adalah ...</b>
+      <label><input type="radio" name="q1" value="a"> Massa atom relatif</label><label><input type="radio" name="q1" value="b"> Nomor atom</label><label><input type="radio" name="q1" value="c"> Warna unsur</label></div>
+    <div class="question"><b>2. Baris mendatar pada tabel periodik disebut ...</b>
+      <label><input type="radio" name="q2" value="a"> Golongan</label><label><input type="radio" name="q2" value="b"> Blok</label><label><input type="radio" name="q2" value="c"> Periode</label></div>
+    <div class="question"><b>3. Kolom vertikal pada tabel periodik disebut ...</b>
+      <label><input type="radio" name="q3" value="a"> Golongan</label><label><input type="radio" name="q3" value="b"> Periode</label><label><input type="radio" name="q3" value="c"> Kulit</label></div>
+    <div class="question"><b>4. Atom netral dengan nomor atom 11 memiliki elektron sebanyak ...</b>
+      <label><input type="radio" name="q4" value="a"> 10</label><label><input type="radio" name="q4" value="b"> 11</label><label><input type="radio" name="q4" value="c"> 12</label></div>
+    <div class="question"><b>5. Unsur-unsur dalam satu golongan cenderung mirip karena ...</b>
+      <label><input type="radio" name="q5" value="a"> Elektron valensinya mirip</label><label><input type="radio" name="q5" value="b"> Jumlah neutronnya selalu sama</label><label><input type="radio" name="q5" value="c"> Warnanya sama</label></div>
+    <div class="question"><b>6. Secara umum, jari-jari atom dalam satu golongan dari atas ke bawah ...</b>
+      <label><input type="radio" name="q6" value="a"> Mengecil</label><label><input type="radio" name="q6" value="b"> Tetap</label><label><input type="radio" name="q6" value="c"> Membesar</label></div>
+    <div class="question"><b>7. Golongan 18 dikenal sebagai kelompok ...</b>
+      <label><input type="radio" name="q7" value="a"> Halogen</label><label><input type="radio" name="q7" value="b"> Gas mulia</label><label><input type="radio" name="q7" value="c"> Logam alkali</label></div>
+    <div class="question"><b>8. Kemampuan atom menarik pasangan elektron dalam ikatan disebut ...</b>
+      <label><input type="radio" name="q8" value="a"> Elektronegativitas</label><label><input type="radio" name="q8" value="b"> Nomor atom</label><label><input type="radio" name="q8" value="c"> Jari-jari atom</label></div>
+    <button type="submit">Periksa jawaban</button>
+    <button type="button" id="resetQuiz" style="background:#485575;margin-left:6px">Ulangi kuis</button>
+  </form>
+  <div class="result" id="quizResult" aria-live="polite"></div>
+</section>
+
+<section id="kesimpulan">
+  <h2>06 — Kesimpulan: pola yang membuat unsur mudah dipahami</h2>
+  <p>Tabel periodik bukan sekadar susunan kotak berisi simbol. Tabel ini merangkum hubungan antara nomor atom, konfigurasi elektron, dan sifat-sifat unsur. Golongan membantu kita melihat kemiripan sifat, sedangkan periode menunjukkan tingkat kulit elektron utama yang terisi.</p>
+  <p>Dalam bidang <b>Sistem Informasi</b>, tabel periodik juga bisa dilihat sebagai contoh pengorganisasian data. Setiap unsur mempunyai atribut seperti nama, simbol, nomor atom, golongan, dan periode. Data yang tersusun rapi dapat dicari, dibandingkan, divisualisasikan, lalu diubah menjadi informasi yang lebih mudah dipahami.</p>
+  <div class="callout">Intinya: data yang terstruktur akan lebih berguna ketika disajikan dengan cara yang jelas dan mudah dijelajahi.</div>
+</section>
+</main>
+<footer>Jelajah Sistem Tabel Periodik • Presentasi interaktif sederhana bertema ruang angkasa</footer>
+<script>
+// Data unsur disusun berdasarkan nomor atom; posisi grid memakai periode dan golongan.
+const raw = [
+[1,"H","Hidrogen",1,1,"nonmetal"],[2,"He","Helium",1,18,"noble"],
+[3,"Li","Litium",2,1,"alkali"],[4,"Be","Berilium",2,2,"alkaline"],[5,"B","Boron",2,13,"metalloid"],[6,"C","Karbon",2,14,"nonmetal"],[7,"N","Nitrogen",2,15,"nonmetal"],[8,"O","Oksigen",2,16,"nonmetal"],[9,"F","Fluorin",2,17,"halogen"],[10,"Ne","Neon",2,18,"noble"],
+[11,"Na","Natrium",3,1,"alkali"],[12,"Mg","Magnesium",3,2,"alkaline"],[13,"Al","Aluminium",3,13,"post"],[14,"Si","Silikon",3,14,"metalloid"],[15,"P","Fosfor",3,15,"nonmetal"],[16,"S","Sulfur",3,16,"nonmetal"],[17,"Cl","Klorin",3,17,"halogen"],[18,"Ar","Argon",3,18,"noble"],
+[19,"K","Kalium",4,1,"alkali"],[20,"Ca","Kalsium",4,2,"alkaline"],[21,"Sc","Skandium",4,3,"transition"],[22,"Ti","Titanium",4,4,"transition"],[23,"V","Vanadium",4,5,"transition"],[24,"Cr","Kromium",4,6,"transition"],[25,"Mn","Mangan",4,7,"transition"],[26,"Fe","Besi",4,8,"transition"],[27,"Co","Kobalt",4,9,"transition"],[28,"Ni","Nikel",4,10,"transition"],[29,"Cu","Tembaga",4,11,"transition"],[30,"Zn","Seng",4,12,"transition"],[31,"Ga","Galium",4,13,"post"],[32,"Ge","Germanium",4,14,"metalloid"],[33,"As","Arsen",4,15,"metalloid"],[34,"Se","Selenium",4,16,"nonmetal"],[35,"Br","Bromin",4,17,"halogen"],[36,"Kr","Kripton",4,18,"noble"],
+[37,"Rb","Rubidium",5,1,"alkali"],[38,"Sr","Stronsium",5,2,"alkaline"],[39,"Y","Itrium",5,3,"transition"],[40,"Zr","Zirkonium",5,4,"transition"],[41,"Nb","Niobium",5,5,"transition"],[42,"Mo","Molibdenum",5,6,"transition"],[43,"Tc","Teknesium",5,7,"transition"],[44,"Ru","Rutenium",5,8,"transition"],[45,"Rh","Rodium",5,9,"transition"],[46,"Pd","Paladium",5,10,"transition"],[47,"Ag","Perak",5,11,"transition"],[48,"Cd","Kadmium",5,12,"transition"],[49,"In","Indium",5,13,"post"],[50,"Sn","Timah",5,14,"post"],[51,"Sb","Antimon",5,15,"metalloid"],[52,"Te","Telurium",5,16,"metalloid"],[53,"I","Iodin",5,17,"halogen"],[54,"Xe","Xenon",5,18,"noble"],
+[55,"Cs","Sesium",6,1,"alkali"],[56,"Ba","Barium",6,2,"alkaline"],[72,"Hf","Hafnium",6,4,"transition"],[73,"Ta","Tantalum",6,5,"transition"],[74,"W","Wolfram",6,6,"transition"],[75,"Re","Renium",6,7,"transition"],[76,"Os","Osmium",6,8,"transition"],[77,"Ir","Iridium",6,9,"transition"],[78,"Pt","Platina",6,10,"transition"],[79,"Au","Emas",6,11,"transition"],[80,"Hg","Raksa",6,12,"transition"],[81,"Tl","Talium",6,13,"post"],[82,"Pb","Timbal",6,14,"post"],[83,"Bi","Bismut",6,15,"post"],[84,"Po","Polonium",6,16,"post"],[85,"At","Astatin",6,17,"halogen"],[86,"Rn","Radon",6,18,"noble"],
+[87,"Fr","Fransium",7,1,"alkali"],[88,"Ra","Radium",7,2,"alkaline"],[104,"Rf","Rutherfordium",7,4,"transition"],[105,"Db","Dubnium",7,5,"transition"],[106,"Sg","Seaborgium",7,6,"transition"],[107,"Bh","Bohrium",7,7,"transition"],[108,"Hs","Hassium",7,8,"transition"],[109,"Mt","Meitnerium",7,9,"transition"],[110,"Ds","Darmstadtium",7,10,"transition"],[111,"Rg","Roentgenium",7,11,"transition"],[112,"Cn","Kopernisium",7,12,"transition"],[113,"Nh","Nihonium",7,13,"post"],[114,"Fl","Flerovium",7,14,"post"],[115,"Mc","Moskovium",7,15,"post"],[116,"Lv","Livermorium",7,16,"post"],[117,"Ts","Tenesin",7,17,"halogen"],[118,"Og","Oganeson",7,18,"noble"],
+[57,"La","Lantanum",8,3,"lanth"],[58,"Ce","Serium",8,4,"lanth"],[59,"Pr","Praseodimium",8,5,"lanth"],[60,"Nd","Neodimium",8,6,"lanth"],[61,"Pm","Prometium",8,7,"lanth"],[62,"Sm","Samarium",8,8,"lanth"],[63,"Eu","Europium",8,9,"lanth"],[64,"Gd","Gadolinium",8,10,"lanth"],[65,"Tb","Terbium",8,11,"lanth"],[66,"Dy","Disprosium",8,12,"lanth"],[67,"Ho","Holmium",8,13,"lanth"],[68,"Er","Erbium",8,14,"lanth"],[69,"Tm","Tulium",8,15,"lanth"],[70,"Yb","Iterbium",8,16,"lanth"],[71,"Lu","Lutesium",8,17,"lanth"],
+[89,"Ac","Aktinium",9,3,"act"],[90,"Th","Torium",9,4,"act"],[91,"Pa","Prot aktinium",9,5,"act"],[92,"U","Uranium",9,6,"act"],[93,"Np","Neptunium",9,7,"act"],[94,"Pu","Plutonium",9,8,"act"],[95,"Am","Amerisium",9,9,"act"],[96,"Cm","Kurium",9,10,"act"],[97,"Bk","Berkelium",9,11,"act"],[98,"Cf","Kalifornium",9,12,"act"],[99,"Es","Einsteinium",9,13,"act"],[100,"Fm","Fermium",9,14,"act"],[101,"Md","Mendelevium",9,15,"act"],[102,"No","Nobelium",9,16,"act"],[103,"Lr","Lawrensium",9,17,"act"]
+];
+const periodic=document.getElementById('periodic');
+raw.forEach(e=>{
+ const [n,sym,name,period,group,cat]=e;
+ const b=document.createElement('button'); b.className='el '+cat;
+ b.style.gridColumn=group; b.style.gridRow=period;
+ b.innerHTML=`<small>${n}</small><b>${sym}</b><small>${name}</small>`;
+ b.title=`${name} (${sym}), nomor atom ${n}`;
+ b.addEventListener('click',()=>showElement(e));
+ periodic.appendChild(b);
+});
+function showElement(e){
+ const [n,sym,name,period,group,cat]=e;
+ document.getElementById('elementInfo').innerHTML=`<h3 style="margin:0">${name} (${sym})</h3><p>Nomor atom: <b>${n}</b> • Periode: <b>${period<=7?period:'deret terpisah'}</b> • Kolom/golongan: <b>${group}</b></p><p class="muted">Kotak ini adalah salah satu entri dalam tabel periodik. Nomor atomnya menunjukkan jumlah proton pada inti atom.</p>`;
+}
+document.getElementById('searchEl').addEventListener('input',function(){
+ const q=this.value.toLowerCase();
+ [...periodic.children].forEach((b,i)=>{const e=raw[i];b.style.opacity=(!q||e[1].toLowerCase().includes(q)||e[2].toLowerCase().includes(q)||String(e[0])===q)?'1':'.18'});
+});
+function updateAtom(){
+ const p=Math.max(1,Math.min(20,Number(document.getElementById('protons').value)||1));
+ const n=Math.max(0,Number(document.getElementById('neutrons').value)||0);
+ const el=Math.max(0,Number(document.getElementById('electrons').value)||0);
+ const names={1:'Hidrogen',2:'Helium',3:'Litium',4:'Berilium',5:'Boron',6:'Karbon',7:'Nitrogen',8:'Oksigen',9:'Fluorin',10:'Neon',11:'Natrium',12:'Magnesium',13:'Aluminium',14:'Silikon',15:'Fosfor',16:'Sulfur',17:'Klorin',18:'Argon',19:'Kalium',20:'Kalsium'};
+ let state=el===p?'netral':el>p?'ion negatif (anion)':'ion positif (kation)';
+ document.getElementById('atomResult').innerHTML=`Nomor atom = <b>${p}</b>, jadi unsurnya <b>${names[p]||'tidak teridentifikasi'}</b>. Jumlah neutron = <b>${n}</b>. Jumlah elektron = <b>${el}</b>, sehingga partikel ini merupakan <b>${state}</b>.`;
+}
+['protons','neutrons','electrons'].forEach(id=>document.getElementById(id).addEventListener('input',updateAtom));
+const answers={q1:'b',q2:'c',q3:'a',q4:'b',q5:'a',q6:'c',q7:'b',q8:'a'};
+const explain={
+q1:'Tabel periodik modern diurutkan berdasarkan nomor atom.',
+q2:'Periode adalah baris mendatar.',
+q3:'Golongan adalah kolom vertikal.',
+q4:'Atom netral memiliki jumlah elektron sama dengan proton.',
+q5:'Elektron valensi berpengaruh besar terhadap sifat kimia.',
+q6:'Ke bawah satu golongan, jumlah kulit elektron bertambah.',
+q7:'Golongan 18 adalah gas mulia.',
+q8:'Elektronegativitas adalah kemampuan menarik pasangan elektron dalam ikatan.'
+};
+document.getElementById('quizForm').addEventListener('submit',function(ev){
+ ev.preventDefault();let score=0,details=[];
+ Object.keys(answers).forEach((q,i)=>{
+  const chosen=this.querySelector(`input[name="${q}"]:checked`);
+  const ok=chosen&&chosen.value===answers[q];if(ok)score++;
+  details.push(`<p><b>${i+1}. ${ok?'Benar ✓':'Belum tepat ✗'}</b> — ${explain[q]}</p>`);
+ });
+ const box=document.getElementById('quizResult');box.style.display='block';
+ box.innerHTML=`<h3>Nilaimu: ${score}/${Object.keys(answers).length}</h3><p>${score===8?'Keren! Kamu sudah menguasai konsep dasarnya.':score>=5?'Bagus, tinggal perkuat beberapa konsep lagi.':'Tidak apa-apa. Baca kembali bagian teori, lalu coba sekali lagi.'}</p>${details.join('')}`;
+ box.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+document.getElementById('resetQuiz').addEventListener('click',()=>{
+ document.getElementById('quizForm').reset();const box=document.getElementById('quizResult');box.style.display='none';box.innerHTML='';
+});
+</script>
+</body>
+</html>
